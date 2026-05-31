@@ -1,0 +1,26 @@
+{
+  "name": "@kas/ui",
+  "version": "0.1.0",
+  "description": "Shared design system for KAS Box Office: tokens, base CSS, components",
+  "type": "module",
+  "main": "src/index.js",
+  "files": [
+    "src",
+    "README.md"
+  ],
+  "exports": {
+    ".": "./src/index.js",
+    "./tokens": "./src/tokens.js",
+    "./css": "./src/base.css"
+  },
+  "scripts": {
+    "test": "echo 'no tests yet'"
+  },
+  "keywords": ["kas", "design-system", "tailwind"],
+  "author": "Kelowna Actors Studio",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nflavel/kas-ui.git"
+  }
+}
